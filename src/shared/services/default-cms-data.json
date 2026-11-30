@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-30T11:59:01.835Z",
+  "updatedAt": "2026-11-17T11:05:17.121Z",
   "siteInfo": {
     "title": "Lycée Français Jacques Prévert",
     "subtitle": "Lycée Français Jacques Prévert de Saly, Sénégal • Réseau AEFE",
@@ -84,7 +84,7 @@
     {
       "id": "rule-tiers-temps",
       "title": "Tiers-Temps (+1/3)",
-      "content": "Majoration horaire automatique pour les élèves bénéficiant de cet aménagement dans les PAP / PPS validés.",
+      "content": "Majoration horaire automatique et salles dédiées pour les élèves bénéficiant d'aménagements PAP / PPS validés.",
       "icon": "shield",
       "category": "Aménagements",
       "isPublished": true,
@@ -378,29 +378,30 @@
       "id": "slot-1794217578733",
       "examId": "exam-1794212893090",
       "examTitle": "Examens blancs - décembre 2026",
-      "subject": "SVT / Maths / AMC",
+      "subject": "SVT / Maths / AMC + tiers temps (sujet 2)",
       "date": "2026-12-10",
       "startTime": "08:00",
       "endTime": "13:20",
       "durationMinutes": 320,
-      "tiersTempsEndTime": "15:07",
-      "tiersTempsDurationMinutes": 427,
+      "tiersTempsEndTime": "13:20",
+      "tiersTempsDurationMinutes": 320,
       "targetLevel": "Terminale (Baccalauréat)",
       "roomNames": [
         "S3"
       ],
-      "ttRoomIds": [],
+      "ttRoomIds": [
+        "room-1794212490400-24-graj"
+      ],
       "customRoomQuotas": {
         "room-1794212490400-24-graj": 15
       },
-      "notes": "",
-      "targetSpecialty": ""
+      "notes": ""
     },
     {
       "id": "slot-1794217811471",
       "examId": "exam-1794212893090",
       "examTitle": "Examens blancs - décembre 2026",
-      "subject": "SVT  / LLCE / Maths + tiers temps (sujet 2)",
+      "subject": "SVT",
       "date": "2026-12-10",
       "startTime": "08:00",
       "endTime": "11:30",
@@ -411,14 +412,11 @@
       "roomNames": [
         "S4"
       ],
-      "ttRoomIds": [
-        "room-1794212490400-25-gwd3"
-      ],
+      "ttRoomIds": [],
       "customRoomQuotas": {
         "room-1794212490400-25-gwd3": 15
       },
-      "notes": "",
-      "targetSpecialty": ""
+      "notes": ""
     },
     {
       "id": "slot-eaf-tt-20261210",
@@ -1115,6 +1113,16 @@
       "mission": "Surveillant titulaire (plein créneau)"
     },
     {
+      "id": "surv-dec2026-22",
+      "examTitle": "Examens blancs - décembre 2026",
+      "slotId": "slot-1794216702499",
+      "roomName": "S3",
+      "date": "2026-12-09",
+      "timeSlot": "08:00 - 12:00",
+      "teacherName": "Mme MOURAIN DIOP Fanelly",
+      "mission": "Surveillant titulaire (plein créneau)"
+    },
+    {
       "id": "surv-dec2026-23",
       "examTitle": "Examens blancs - décembre 2026",
       "slotId": "slot-1794216903837",
@@ -1215,6 +1223,36 @@
       "mission": "Surveillant relais (11:00 - 12:00)"
     },
     {
+      "id": "surv-dec2026-33",
+      "examTitle": "Examens blancs - décembre 2026",
+      "slotId": "slot-1794217578733",
+      "roomName": "S3",
+      "date": "2026-12-10",
+      "timeSlot": "12:00 - 13:20",
+      "teacherName": "Mme D'AQUINO Roselyne",
+      "mission": "Surveillant relais (12:00 - 13:20)"
+    },
+    {
+      "id": "surv-dec2026-34",
+      "examTitle": "Examens blancs - décembre 2026",
+      "slotId": "slot-1794217811471",
+      "roomName": "S4",
+      "date": "2026-12-10",
+      "timeSlot": "08:00 - 11:30",
+      "teacherName": "Mme MICHON GUILLAUME Mathilde",
+      "mission": "Surveillant titulaire (plein créneau)"
+    },
+    {
+      "id": "surv-dec2026-35",
+      "examTitle": "Examens blancs - décembre 2026",
+      "slotId": "slot-1794217095840",
+      "roomName": "Renfort",
+      "date": "2026-12-10",
+      "timeSlot": "08:00 - 12:00",
+      "teacherName": "Mme D'AQUINO Roselyne",
+      "mission": "Surveillant renfort"
+    },
+    {
       "id": "surv-dec2026-36",
       "examTitle": "Examens blancs - décembre 2026",
       "slotId": "slot-1794217095840",
@@ -1313,46 +1351,6 @@
       "timeSlot": "14:00 - 18:00",
       "teacherName": "M. TOURE Babacar",
       "mission": "Surveillant renfort"
-    },
-    {
-      "id": "surv-custom-1795692677598-0a18",
-      "examTitle": "Examens blancs - décembre 2026",
-      "slotId": "slot-1794216702499",
-      "roomName": "S3",
-      "date": "2026-12-09",
-      "timeSlot": "08:00 - 10:00",
-      "teacherName": "M. FAYE François",
-      "mission": "Surveillant relais (08:00 - 10:00)"
-    },
-    {
-      "id": "surv-custom-1795692702845-l1x6",
-      "examTitle": "Examens blancs - décembre 2026",
-      "slotId": "slot-1794216702499",
-      "roomName": "S3",
-      "date": "2026-12-09",
-      "timeSlot": "10:00 - 12:00",
-      "teacherName": "Mme MOURAIN DIOP Fanelly",
-      "mission": "Surveillant relais (10:00 - 12:00)"
-    },
-    {
-      "id": "surv-custom-1796033005995-gyjl",
-      "examTitle": "Examens blancs - décembre 2026",
-      "slotId": "slot-1794217811471",
-      "roomName": "S4",
-      "date": "2026-12-10",
-      "timeSlot": "08:00 - 12:10",
-      "teacherName": "Mme MICHON GUILLAUME Mathilde",
-      "mission": "Surveillant relais (08:00 - 12:10)"
-    },
-    {
-      "id": "surv-custom-1796033067113-mu02",
-      "examTitle": "Examens blancs - décembre 2026",
-      "slotId": "slot-1794217811471",
-      "roomName": "S4",
-      "date": "2026-12-10",
-      "timeSlot": "12:10 - 13:20",
-      "teacherName": "Mme D'AQUINO Roselyne",
-      "mission": "Surveillant relais (12:10 - 13:20)"
     }
   ],
   "candidates": [
@@ -3024,19 +3022,19 @@
           "slotId": "slot-1794216179405",
           "examId": "exam-1794212893090"
         },
+        "slot-1794217811471": {
+          "roomName": "S4",
+          "tableNumber": "6",
+          "anonymatNumber": "EXAM-0140",
+          "slotId": "slot-1794217811471",
+          "examId": "exam-1794212893090"
+        },
         "slot-philo-tt-20261208": {
           "roomName": "S2",
           "tableNumber": "1",
           "anonymatNumber": "EXAM-TT001",
           "examId": "exam-1794212893090",
           "slotId": "slot-philo-tt-20261208"
-        },
-        "slot-1794217811471": {
-          "roomName": "S4",
-          "tableNumber": "12",
-          "anonymatNumber": "EXAM-0140",
-          "examId": "exam-1794212893090",
-          "slotId": "slot-1794217811471"
         }
       }
     },
@@ -3276,19 +3274,19 @@
           "slotId": "slot-1794216179405",
           "examId": "exam-1794212893090"
         },
+        "slot-1794217321845": {
+          "roomName": "S2",
+          "tableNumber": "13",
+          "anonymatNumber": "EXAM-0146",
+          "slotId": "slot-1794217321845",
+          "examId": "exam-1794212893090"
+        },
         "slot-philo-tt-20261208": {
           "roomName": "S2",
           "tableNumber": "2",
           "anonymatNumber": "EXAM-TT002",
           "examId": "exam-1794212893090",
           "slotId": "slot-philo-tt-20261208"
-        },
-        "slot-1794217811471": {
-          "roomName": "S4",
-          "tableNumber": "13",
-          "anonymatNumber": "EXAM-0146",
-          "examId": "exam-1794212893090",
-          "slotId": "slot-1794217811471"
         }
       }
     },
@@ -3318,19 +3316,19 @@
           "slotId": "slot-1794216179405",
           "examId": "exam-1794212893090"
         },
+        "slot-1794217811471": {
+          "roomName": "S4",
+          "tableNumber": "10",
+          "anonymatNumber": "EXAM-0147",
+          "slotId": "slot-1794217811471",
+          "examId": "exam-1794212893090"
+        },
         "slot-philo-tt-20261208": {
           "roomName": "S2",
           "tableNumber": "3",
           "anonymatNumber": "EXAM-TT003",
           "examId": "exam-1794212893090",
           "slotId": "slot-philo-tt-20261208"
-        },
-        "slot-1794217811471": {
-          "roomName": "S4",
-          "tableNumber": "10",
-          "anonymatNumber": "EXAM-0147",
-          "examId": "exam-1794212893090",
-          "slotId": "slot-1794217811471"
         }
       }
     },
@@ -3402,19 +3400,19 @@
           "slotId": "slot-1794216179405",
           "examId": "exam-1794212893090"
         },
+        "slot-1794217811471": {
+          "roomName": "S4",
+          "tableNumber": "11",
+          "anonymatNumber": "EXAM-0149",
+          "slotId": "slot-1794217811471",
+          "examId": "exam-1794212893090"
+        },
         "slot-philo-tt-20261208": {
           "roomName": "S2",
           "tableNumber": "4",
           "anonymatNumber": "EXAM-TT004",
           "examId": "exam-1794212893090",
           "slotId": "slot-philo-tt-20261208"
-        },
-        "slot-1794217811471": {
-          "roomName": "S4",
-          "tableNumber": "11",
-          "anonymatNumber": "EXAM-0149",
-          "examId": "exam-1794212893090",
-          "slotId": "slot-1794217811471"
         }
       }
     },

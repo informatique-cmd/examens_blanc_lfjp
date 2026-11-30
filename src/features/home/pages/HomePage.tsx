@@ -17,6 +17,8 @@ import {
   X,
   FileText,
   Briefcase,
+  Download,
+  ExternalLink,
 } from "lucide-react";
 
 import HomeHero from "../components/HomeHero";
@@ -55,6 +57,31 @@ const normalizeSearchStr = (s?: string) =>
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .trim();
+
+interface OfficialDirectionDocument {
+  id: string;
+  title: string;
+  subtitle: string;
+  viewUrl: string;
+  downloadUrl: string;
+}
+
+const OFFICIAL_DIRECTION_DOCUMENTS: OfficialDirectionDocument[] = [
+  {
+    id: "doc-mode-examen",
+    title: "ACTIVER LE MODE EXAMEN",
+    subtitle: "Procédure officielle de mise en mode examen des calculatrices pour les épreuves.",
+    viewUrl: "https://drive.google.com/file/d/1we_x7bBdWUao0XjPHJhMdACMn99p_S7F/view?usp=sharing",
+    downloadUrl: "https://drive.google.com/uc?export=download&id=1we_x7bBdWUao0XjPHJhMdACMn99p_S7F",
+  },
+  {
+    id: "doc-consignes-surveillants",
+    title: "CONSIGNES AUX SURVEILLANTS D'ÉPREUVES",
+    subtitle: "Protocole de surveillance, distribution des copies et gestion des incidents en salle.",
+    viewUrl: "https://drive.google.com/file/d/1qpjUtSe_zSwMSIUQ-tdudx9fN8zG_lIe/view?usp=sharing",
+    downloadUrl: "https://drive.google.com/uc?export=download&id=1qpjUtSe_zSwMSIUQ-tdudx9fN8zG_lIe",
+  },
+];
 
 // Correlates whether a candidate belongs to an exam session (multi-level & per-exam aware)
 const isCandidateInExam = (cand: CmsCandidate, exam: CmsExam): boolean => {
@@ -542,6 +569,70 @@ export default function HomePage() {
                 Directives institutionnelles impératives pour les candidats, familles et équipes pédagogiques afin de garantir la régularité et l&apos;équité des épreuves.
               </p>
             </div>
+          </div>
+
+          {/* Official Direction PDF Documents */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-4">
+            {OFFICIAL_DIRECTION_DOCUMENTS.map((doc) => (
+              <div
+                key={doc.id}
+                className="group relative flex flex-col justify-between gap-3.5 rounded-xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-blue-50/40 p-4 shadow-2xs transition hover:border-[#1D4ED8]/50 hover:shadow-sm"
+              >
+                {/* Full-card clickable overlay to view the document */}
+                <a
+                  href={doc.viewUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Consulter le document officiel : ${doc.title}`}
+                  className="absolute inset-0 z-0 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1D4ED8] focus:ring-offset-1"
+                />
+
+                <div className="relative z-10 pointer-events-none flex items-start gap-3">
+                  <div className="flex h-11 w-11 shrink-0 flex-col items-center justify-center rounded-xl border border-red-200 bg-red-50 text-[#c92a2a] shadow-2xs transition group-hover:bg-[#c92a2a] group-hover:text-white group-hover:border-[#c92a2a]">
+                    <FileText className="h-5 w-5" />
+                    <span className="text-[8px] font-black uppercase tracking-wider leading-none mt-0.5">
+                      PDF
+                    </span>
+                  </div>
+
+                  <div className="min-w-0 flex-1 space-y-1">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-red-50 border border-red-200 text-[#c92a2a] font-bold text-[10px] uppercase tracking-wider">
+                        Directives Direction
+                      </span>
+                    </div>
+                    <h3 className="text-sm font-extrabold text-[#0F2A56] leading-snug tracking-tight group-hover:text-[#1D4ED8] transition">
+                      {doc.title}
+                    </h3>
+                    <p className="text-[11px] text-slate-600 leading-relaxed">
+                      {doc.subtitle}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="relative z-10 flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/80">
+                  <a
+                    href={doc.viewUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex flex-1 min-w-[145px] items-center justify-center gap-1.5 rounded-lg bg-[#0F2A56] px-3 py-2 text-xs font-bold text-white shadow-2xs transition hover:bg-[#1D4ED8]"
+                  >
+                    <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                    <span>Consulter le document</span>
+                  </a>
+                  <a
+                    href={doc.downloadUrl}
+                    download
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-red-200 bg-white px-3 py-2 text-xs font-bold text-[#c92a2a] shadow-2xs transition hover:bg-red-50 hover:border-red-300"
+                  >
+                    <Download className="h-3.5 w-3.5 shrink-0" />
+                    <span>Télécharger (PDF)</span>
+                  </a>
+                </div>
+              </div>
+            ))}
           </div>
 
           {/* Dynamic Official Rule Cards */}
