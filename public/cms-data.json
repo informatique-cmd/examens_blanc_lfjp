@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-30T10:20:38.042Z",
+  "updatedAt": "2026-11-30T10:41:51.787Z",
   "siteInfo": {
     "title": "Lycée Français Jacques Prévert",
     "subtitle": "Lycée Français Jacques Prévert de Saly, Sénégal • Réseau AEFE",
@@ -389,9 +389,7 @@
       "roomNames": [
         "S3"
       ],
-      "ttRoomIds": [
-        "room-1794212490400-24-graj"
-      ],
+      "ttRoomIds": [],
       "customRoomQuotas": {
         "room-1794212490400-24-graj": 15
       },
@@ -413,7 +411,9 @@
       "roomNames": [
         "S4"
       ],
-      "ttRoomIds": [],
+      "ttRoomIds": [
+        "room-1794212490400-25-gwd3"
+      ],
       "customRoomQuotas": {
         "room-1794212490400-25-gwd3": 15
       },
@@ -3034,19 +3034,19 @@
           "slotId": "slot-1794216179405",
           "examId": "exam-1794212893090"
         },
-        "slot-1794217811471": {
-          "roomName": "S4",
-          "tableNumber": "6",
-          "anonymatNumber": "EXAM-0140",
-          "slotId": "slot-1794217811471",
-          "examId": "exam-1794212893090"
-        },
         "slot-philo-tt-20261208": {
           "roomName": "S2",
           "tableNumber": "1",
           "anonymatNumber": "EXAM-TT001",
           "examId": "exam-1794212893090",
           "slotId": "slot-philo-tt-20261208"
+        },
+        "slot-1794217811471": {
+          "roomName": "S4",
+          "tableNumber": "12",
+          "anonymatNumber": "EXAM-0140",
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794217811471"
         }
       }
     },
@@ -3286,19 +3286,19 @@
           "slotId": "slot-1794216179405",
           "examId": "exam-1794212893090"
         },
-        "slot-1794217321845": {
-          "roomName": "S2",
-          "tableNumber": "13",
-          "anonymatNumber": "EXAM-0146",
-          "slotId": "slot-1794217321845",
-          "examId": "exam-1794212893090"
-        },
         "slot-philo-tt-20261208": {
           "roomName": "S2",
           "tableNumber": "2",
           "anonymatNumber": "EXAM-TT002",
           "examId": "exam-1794212893090",
           "slotId": "slot-philo-tt-20261208"
+        },
+        "slot-1794217811471": {
+          "roomName": "S4",
+          "tableNumber": "13",
+          "anonymatNumber": "EXAM-0146",
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794217811471"
         }
       }
     },
@@ -3328,19 +3328,19 @@
           "slotId": "slot-1794216179405",
           "examId": "exam-1794212893090"
         },
-        "slot-1794217811471": {
-          "roomName": "S4",
-          "tableNumber": "10",
-          "anonymatNumber": "EXAM-0147",
-          "slotId": "slot-1794217811471",
-          "examId": "exam-1794212893090"
-        },
         "slot-philo-tt-20261208": {
           "roomName": "S2",
           "tableNumber": "3",
           "anonymatNumber": "EXAM-TT003",
           "examId": "exam-1794212893090",
           "slotId": "slot-philo-tt-20261208"
+        },
+        "slot-1794217811471": {
+          "roomName": "S4",
+          "tableNumber": "10",
+          "anonymatNumber": "EXAM-0147",
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794217811471"
         }
       }
     },
@@ -3412,19 +3412,19 @@
           "slotId": "slot-1794216179405",
           "examId": "exam-1794212893090"
         },
-        "slot-1794217811471": {
-          "roomName": "S4",
-          "tableNumber": "11",
-          "anonymatNumber": "EXAM-0149",
-          "slotId": "slot-1794217811471",
-          "examId": "exam-1794212893090"
-        },
         "slot-philo-tt-20261208": {
           "roomName": "S2",
           "tableNumber": "4",
           "anonymatNumber": "EXAM-TT004",
           "examId": "exam-1794212893090",
           "slotId": "slot-philo-tt-20261208"
+        },
+        "slot-1794217811471": {
+          "roomName": "S4",
+          "tableNumber": "11",
+          "anonymatNumber": "EXAM-0149",
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794217811471"
         }
       }
     },

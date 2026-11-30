@@ -1,4 +1,4 @@
-// Fichier généré automatiquement par le CMS LFJP le 30/11/2026 à 10:20:38
+// Fichier généré automatiquement par le CMS LFJP le 30/11/2026 à 10:41:51
 // Ce fichier est déployé automatiquement sur Vercel lors de chaque commit GitHub.
 
 export const HOME_PAGE_CONTENT = {
