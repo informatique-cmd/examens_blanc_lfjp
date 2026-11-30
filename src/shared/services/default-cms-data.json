@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-30T08:40:54.963Z",
+  "updatedAt": "2026-11-30T10:20:38.042Z",
   "siteInfo": {
     "title": "Lycée Français Jacques Prévert",
     "subtitle": "Lycée Français Jacques Prévert de Saly, Sénégal • Réseau AEFE",
@@ -378,13 +378,13 @@
       "id": "slot-1794217578733",
       "examId": "exam-1794212893090",
       "examTitle": "Examens blancs - décembre 2026",
-      "subject": "SVT / Maths / AMC + tiers temps (sujet 2)",
+      "subject": "SVT / Maths / AMC",
       "date": "2026-12-10",
       "startTime": "08:00",
       "endTime": "13:20",
       "durationMinutes": 320,
-      "tiersTempsEndTime": "13:20",
-      "tiersTempsDurationMinutes": 320,
+      "tiersTempsEndTime": "15:07",
+      "tiersTempsDurationMinutes": 427,
       "targetLevel": "Terminale (Baccalauréat)",
       "roomNames": [
         "S3"
@@ -395,13 +395,14 @@
       "customRoomQuotas": {
         "room-1794212490400-24-graj": 15
       },
-      "notes": ""
+      "notes": "",
+      "targetSpecialty": ""
     },
     {
       "id": "slot-1794217811471",
       "examId": "exam-1794212893090",
       "examTitle": "Examens blancs - décembre 2026",
-      "subject": "SVT",
+      "subject": "SVT  / LLCE / Maths + tiers temps (sujet 2)",
       "date": "2026-12-10",
       "startTime": "08:00",
       "endTime": "11:30",
@@ -416,7 +417,8 @@
       "customRoomQuotas": {
         "room-1794212490400-25-gwd3": 15
       },
-      "notes": ""
+      "notes": "",
+      "targetSpecialty": ""
     },
     {
       "id": "slot-eaf-tt-20261210",
@@ -1213,26 +1215,6 @@
       "mission": "Surveillant relais (11:00 - 12:00)"
     },
     {
-      "id": "surv-dec2026-33",
-      "examTitle": "Examens blancs - décembre 2026",
-      "slotId": "slot-1794217578733",
-      "roomName": "S3",
-      "date": "2026-12-10",
-      "timeSlot": "12:00 - 13:20",
-      "teacherName": "Mme D'AQUINO Roselyne",
-      "mission": "Surveillant relais (12:00 - 13:20)"
-    },
-    {
-      "id": "surv-dec2026-34",
-      "examTitle": "Examens blancs - décembre 2026",
-      "slotId": "slot-1794217811471",
-      "roomName": "S4",
-      "date": "2026-12-10",
-      "timeSlot": "08:00 - 11:30",
-      "teacherName": "Mme MICHON GUILLAUME Mathilde",
-      "mission": "Surveillant titulaire (plein créneau)"
-    },
-    {
       "id": "surv-dec2026-35",
       "examTitle": "Examens blancs - décembre 2026",
       "slotId": "slot-1794217095840",
@@ -1361,6 +1343,26 @@
       "timeSlot": "10:00 - 12:00",
       "teacherName": "Mme MOURAIN DIOP Fanelly",
       "mission": "Surveillant relais (10:00 - 12:00)"
+    },
+    {
+      "id": "surv-custom-1796033005995-gyjl",
+      "examTitle": "Examens blancs - décembre 2026",
+      "slotId": "slot-1794217811471",
+      "roomName": "S4",
+      "date": "2026-12-10",
+      "timeSlot": "08:00 - 12:10",
+      "teacherName": "Mme MICHON GUILLAUME Mathilde",
+      "mission": "Surveillant relais (08:00 - 12:10)"
+    },
+    {
+      "id": "surv-custom-1796033067113-mu02",
+      "examTitle": "Examens blancs - décembre 2026",
+      "slotId": "slot-1794217811471",
+      "roomName": "S4",
+      "date": "2026-12-10",
+      "timeSlot": "12:10 - 13:20",
+      "teacherName": "Mme D'AQUINO Roselyne",
+      "mission": "Surveillant relais (12:10 - 13:20)"
     }
   ],
   "candidates": [
