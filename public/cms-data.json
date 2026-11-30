@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-30T10:41:51.787Z",
+  "updatedAt": "2026-11-30T11:59:01.835Z",
   "siteInfo": {
     "title": "Lycée Français Jacques Prévert",
     "subtitle": "Lycée Français Jacques Prévert de Saly, Sénégal • Réseau AEFE",
@@ -1213,16 +1213,6 @@
       "timeSlot": "11:00 - 12:00",
       "teacherName": "M. THOMAS Yvon",
       "mission": "Surveillant relais (11:00 - 12:00)"
-    },
-    {
-      "id": "surv-dec2026-35",
-      "examTitle": "Examens blancs - décembre 2026",
-      "slotId": "slot-1794217095840",
-      "roomName": "Renfort",
-      "date": "2026-12-10",
-      "timeSlot": "08:00 - 12:00",
-      "teacherName": "Mme D'AQUINO Roselyne",
-      "mission": "Surveillant renfort"
     },
     {
       "id": "surv-dec2026-36",
