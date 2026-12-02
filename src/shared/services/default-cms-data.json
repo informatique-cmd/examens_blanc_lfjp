@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-01T18:07:22.512Z",
+  "updatedAt": "2026-12-02T09:51:28.847Z",
   "siteInfo": {
     "title": "Lycée Français Jacques Prévert",
     "subtitle": "Lycée Français Jacques Prévert de Saly, Sénégal • Réseau AEFE",
@@ -5433,6 +5433,78 @@
           "anonymatNumber": "EXAM-0205",
           "slotId": "slot-1794491460539",
           "examId": "exam-1794212893090"
+        }
+      }
+    },
+    {
+      "id": "cand-1796202847789-1-wfgb",
+      "lastName": "KIWAN",
+      "firstName": "Karim",
+      "className": "1ERE1",
+      "examName": "Examens blancs - décembre 2026",
+      "roomName": "S5",
+      "convocationTime": "07h45",
+      "accommodation": "",
+      "isTiersTemps": false,
+      "tableNumber": "13",
+      "anonymatNumber": "EXAM-0206",
+      "assignmentsByExam": {
+        "exam-1794212893090": {
+          "roomName": "S5",
+          "tableNumber": "13",
+          "anonymatNumber": "EXAM-0206"
+        }
+      },
+      "assignmentsBySlot": {
+        "slot-1794490717838": {
+          "roomName": "S5",
+          "tableNumber": "13",
+          "anonymatNumber": "EXAM-0206",
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794490717838"
+        },
+        "slot-1794218055276": {
+          "roomName": "S3",
+          "tableNumber": "14",
+          "anonymatNumber": "EXAM-0206",
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794218055276"
+        }
+      }
+    },
+    {
+      "id": "cand-1796202847789-2-66wk",
+      "lastName": "THIARE",
+      "firstName": "TRACY FRANCOISE DIBOR",
+      "className": "1ERE1",
+      "examName": "Examens blancs - décembre 2026",
+      "roomName": "S3",
+      "convocationTime": "07h45",
+      "accommodation": "",
+      "isTiersTemps": false,
+      "tableNumber": "14",
+      "anonymatNumber": "EXAM-0207",
+      "assignmentsByExam": {
+        "exam-1794212893090": {
+          "roomName": "S3",
+          "tableNumber": "14",
+          "anonymatNumber": "EXAM-0207"
+        }
+      },
+      "assignmentsBySlot": {
+        "slot-1794491460539": {
+          "roomName": "S3",
+          "tableNumber": "14",
+          "anonymatNumber": "EXAM-0207",
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794491460539"
+        },
+        "slot-1794218055276": {
+          "roomName": "S3",
+          "tableNumber": "13",
+          "anonymatNumber": "EXAM-0207",
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794218055276"
         }
       }
     }
