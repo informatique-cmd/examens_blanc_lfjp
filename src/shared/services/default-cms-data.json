@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-02T09:51:28.847Z",
+  "updatedAt": "2026-12-03T15:10:52.977Z",
   "siteInfo": {
     "title": "Lycée Français Jacques Prévert",
     "subtitle": "Lycée Français Jacques Prévert de Saly, Sénégal • Réseau AEFE",
@@ -2597,12 +2597,12 @@
           "slotId": "slot-1794216702499",
           "examId": "exam-1794212893090"
         },
-        "slot-1794217811471": {
-          "roomName": "S4",
-          "tableNumber": "8",
+        "slot-1794217578733": {
+          "roomName": "S3",
+          "tableNumber": "15",
           "anonymatNumber": "EXAM-0129",
-          "slotId": "slot-1794217811471",
-          "examId": "exam-1794212893090"
+          "examId": "exam-1794212893090",
+          "slotId": "slot-1794217578733"
         }
       }
     },
